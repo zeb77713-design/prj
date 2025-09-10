@@ -1,0 +1,10 @@
+{
+  "vueCompilerOptions": {
+    "globalTypesPath": "./node_modules/.vue-global-types.d.ts"
+  },
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.node.json" },
+    { "path": "./tsconfig.app.json" }
+  ]
+}
